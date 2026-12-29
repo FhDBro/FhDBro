@@ -2,19 +2,19 @@
 
 # Tawhidul Islam
 
-<sub><b>Co-founder at <a href="https://torkodevs.com">Torko Devs</a> · Web, Cloud &amp; Networking</b></sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero-header.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/hero-header.svg"><img src="assets/dark/hero-header.svg" alt="Co-founder at Torko Devs, Web, Cloud &amp; Networking" /></picture>
 
-<br/><br/>
-
-<a href="https://torkodevs.com" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/badge-torkodevs.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/badge-torkodevs.svg"><img src="assets/dark/badge-torkodevs.svg" alt="Torko Devs" /></picture></a>
-<a href="https://visacrafts.com" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/badge-visacrafts.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/badge-visacrafts.svg"><img src="assets/dark/badge-visacrafts.svg" alt="VisaCrafts" /></picture></a>
-<a href="mailto:hello@torkodevs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/badge-email.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/badge-email.svg"><img src="assets/dark/badge-email.svg" alt="Email" /></picture></a>
-
-<br/><br/>
+<br/>
 
 Designing and engineering fast custom websites, cloud infrastructure, and clean networking setups.
 
 <br/>
+
+<a href="https://torkodevs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/badge-torkodevs.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/badge-torkodevs.svg"><img src="assets/dark/badge-torkodevs.svg" alt="Torko Devs" /></picture></a>
+<a href="https://visacrafts.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/badge-visacrafts.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/badge-visacrafts.svg"><img src="assets/dark/badge-visacrafts.svg" alt="VisaCrafts" /></picture></a>
+<a href="mailto:hello@torkodevs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/badge-email.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/badge-email.svg"><img src="assets/dark/badge-email.svg" alt="Email" /></picture></a>
+
+<br/><br/>
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/pill-ts.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/pill-ts.svg"><img src="assets/dark/pill-ts.svg" alt="TypeScript" /></picture>

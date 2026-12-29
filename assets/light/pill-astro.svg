@@ -1,27 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="88" height="40" viewBox="0 0 88 40" role="img" aria-label="Astro">
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="48" viewBox="0 0 98 48" role="img" aria-label="Astro">
   <defs>
-    <clipPath id="pc_as_light"><rect x="2" y="2" width="84" height="36" rx="18"/></clipPath>
-    <linearGradient id="pbg_as_light" x1="0" y1="0" x2="0" y2="1">
+    <style>
+      @keyframes pl_astro_light_spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .pl_astro_light_medallion {
+        transform-box: view-box;
+        transform-origin: 24px 24px;
+        animation: pl_astro_light_spin 10.5s linear infinite;
+        animation-delay: -2.9s;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+
+    <clipPath id="pl_astro_light_clip">
+      <rect x="3" y="3" width="92" height="42" rx="21"/>
+    </clipPath>
+
+    <linearGradient id="pl_astro_light_bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#F3F0E9"/>
+      <stop offset="100%" stop-color="#F3EFE7"/>
     </linearGradient>
-    <linearGradient id="pch_as_light" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F59958"/>
-      <stop offset="100%" stop-color="#B5450E"/>
+
+    <linearGradient id="pl_astro_light_med" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E86A2C"/>
+      <stop offset="100%" stop-color="#A63A0A"/>
     </linearGradient>
-    <radialGradient id="porb_as_light" cx="16%" cy="50%" r="55%">
-      <stop offset="0%" stop-color="#F59958" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#F59958" stop-opacity="0"/>
+
+    <radialGradient id="pl_astro_light_orb" cx="16%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#E86A2C" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#E86A2C" stop-opacity="0"/>
     </radialGradient>
+
+    <linearGradient id="pl_astro_light_rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="pl_astro_light_shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.1" flood-color="#000000" flood-opacity="0.11"/>
+    </filter>
   </defs>
-  <g clip-path="url(#pc_as_light)">
-    <rect x="2" y="2" width="84" height="36" rx="18" fill="url(#pbg_as_light)"/>
-    <circle cx="20" cy="20" r="28" fill="url(#porb_as_light)"/>
+
+  <g filter="url(#pl_astro_light_shadow)">
+    <rect x="3" y="3" width="92" height="42" rx="21" fill="url(#pl_astro_light_bg)"/>
   </g>
-  <rect x="2.6" y="2.6" width="82.8" height="34.8" rx="17.4" fill="none" stroke="rgba(29,30,34,0.13)" stroke-width="1.1"/>
-  <path d="M 18 3.4 H 70" stroke="rgba(255,255,255,0.9)" stroke-width="0.9" stroke-linecap="round"/>
-  <circle cx="20" cy="20" r="12" fill="url(#pch_as_light)"/>
-  <circle cx="20" cy="20" r="11.6" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="0.7"/>
-  <g transform="translate(12.5, 12.5) scale(0.625)"><path d="M12 3l6.5 16-6.5-3.2L5.5 19 12 3z" fill="#FFFFFF"/></g>
-  <text x="40" y="24.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="-0.1" fill="#1D1E22">Astro</text>
+
+  <g clip-path="url(#pl_astro_light_clip)">
+    <circle cx="24" cy="24" r="30" fill="url(#pl_astro_light_orb)"/>
+  </g>
+
+  <rect x="3.6" y="3.6" width="90.8" height="40.8" rx="20.4" fill="none" stroke="rgba(29,30,34,0.14)" stroke-width="1.1"/>
+  <path d="M 24 4.2 H 74" stroke="url(#pl_astro_light_rim)" stroke-width="0.9" stroke-linecap="round"/>
+
+  <g class="pl_astro_light_medallion">
+    <path d="M 37.80 24.00 C 37.80 24.55, 36.96 25.15, 36.49 25.64 C 36.03 26.14, 35.15 26.42, 35.01 26.95 C 34.87 27.48, 35.48 28.16, 35.64 28.82 C 35.80 29.48, 36.23 30.43, 35.95 30.90 C 35.68 31.37, 34.64 31.48, 34.00 31.67 C 33.35 31.86, 32.45 31.67, 32.06 32.06 C 31.67 32.45, 31.86 33.35, 31.67 34.00 C 31.48 34.64, 31.37 35.68, 30.90 35.95 C 30.43 36.23, 29.48 35.80, 28.82 35.64 C 28.16 35.48, 27.48 34.87, 26.95 35.01 C 26.42 35.15, 26.14 36.03, 25.64 36.49 C 25.15 36.96, 24.55 37.80, 24.00 37.80 C 23.45 37.80, 22.85 36.96, 22.36 36.49 C 21.86 36.03, 21.58 35.15, 21.05 35.01 C 20.52 34.87, 19.84 35.48, 19.18 35.64 C 18.52 35.80, 17.57 36.23, 17.10 35.95 C 16.63 35.68, 16.52 34.64, 16.33 34.00 C 16.14 33.35, 16.33 32.45, 15.94 32.06 C 15.55 31.67, 14.65 31.86, 14.00 31.67 C 13.36 31.48, 12.32 31.37, 12.05 30.90 C 11.77 30.43, 12.20 29.48, 12.36 28.82 C 12.52 28.16, 13.13 27.48, 12.99 26.95 C 12.85 26.42, 11.97 26.14, 11.51 25.64 C 11.04 25.15, 10.20 24.55, 10.20 24.00 C 10.20 23.45, 11.04 22.85, 11.51 22.36 C 11.97 21.86, 12.85 21.58, 12.99 21.05 C 13.13 20.52, 12.52 19.84, 12.36 19.18 C 12.20 18.52, 11.77 17.57, 12.05 17.10 C 12.32 16.63, 13.36 16.52, 14.00 16.33 C 14.65 16.14, 15.55 16.33, 15.94 15.94 C 16.33 15.55, 16.14 14.65, 16.33 14.00 C 16.52 13.36, 16.63 12.32, 17.10 12.05 C 17.57 11.77, 18.52 12.20, 19.18 12.36 C 19.84 12.52, 20.52 13.13, 21.05 12.99 C 21.58 12.85, 21.86 11.97, 22.36 11.51 C 22.85 11.04, 23.45 10.20, 24.00 10.20 C 24.55 10.20, 25.15 11.04, 25.64 11.51 C 26.14 11.97, 26.42 12.85, 26.95 12.99 C 27.48 13.13, 28.16 12.52, 28.82 12.36 C 29.48 12.20, 30.43 11.77, 30.90 12.05 C 31.37 12.32, 31.48 13.36, 31.67 14.00 C 31.86 14.65, 31.67 15.55, 32.06 15.94 C 32.45 16.33, 33.35 16.14, 34.00 16.33 C 34.64 16.52, 35.68 16.63, 35.95 17.10 C 36.23 17.57, 35.80 18.52, 35.64 19.18 C 35.48 19.84, 34.87 20.52, 35.01 21.05 C 35.15 21.58, 36.03 21.86, 36.49 22.36 C 36.96 22.85, 37.80 23.45, 37.80 24.00 Z" fill="url(#pl_astro_light_med)" stroke="rgba(255,255,255,0.72)" stroke-width="0.9"/>
+  </g>
+
+  <g transform="translate(16.50, 16.50) scale(0.6250)">
+    <path d="M12 3l6.5 16-6.5-3.2L5.5 19 12 3z" fill="#FFFFFF"/>
+  </g>
+
+  <text x="44" y="28.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.1" fill="#1D1E22">Astro</text>
 </svg>
